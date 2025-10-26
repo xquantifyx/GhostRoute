@@ -1,0 +1,7 @@
+# GhostRoute Dependencies
+
+# Core dependencies (no external packages required for basic functionality)
+# All core modules use Python standard library only
+
+# Optional dependencies for enhanced features
+requests>=2.25.0          # For HTTP operations in tools
